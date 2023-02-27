@@ -14,7 +14,16 @@ CREATE TABLE `student` (
   `Firstname` varchar(45) DEFAULT NULL,
   `Course` varchar(45) DEFAULT NULL,
   `DateEnrolled` date DEFAULT NULL,
+  PRIMARY KEY (`Id`)## Student table
+CREATE TABLE `student` (
+  `Id` int NOT NULL AUTO_INCREMENT,
+  `StudentId` varchar(45) DEFAULT NULL,
+  `Lastname` varchar(45) DEFAULT NULL,
+  `Firstname` varchar(45) DEFAULT NULL,
+  `Course` varchar(45) DEFAULT NULL,
+  `DateEnrolled` date DEFAULT NULL,
   PRIMARY KEY (`Id`)
+) ENGINE=InnoDB AUTO_INCREMENT=
 ) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 
 ## User table
 CREATE TABLE `user` (
@@ -26,3 +35,4 @@ CREATE TABLE `user` (
   `EnrollmentDate` datetime NOT NULL,
   PRIMARY KEY (`Id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_
+
